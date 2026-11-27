@@ -1,15 +1,11 @@
-###################################################################################################
-# Wind Turbine Drawings - A MATLAB toolbox for 3-D figures and animations of wind energy concepts #
-#                                                                                                 #
-# Author: Delphine De Tavernier                                                                   #
-# License: MIT, see [LICENSE](LICENSE). Copyright (c) 2017-2026 Delphine De Tavernier.            #
-#                                                                                                 #
-# If you use this toolbox or its figures in a publication or presentation, please cite it as:     #
-# D. De Tavernier, Wind turbine drawings: a MATLAB toolbox for 3-D figures, and animations of     #
-# wind energy concepts, 2026. <link or DOI>                                                       #
-###################################################################################################
+# Wind Turbine Drawings - A MATLAB toolbox for 3-D figures and animations of wind energy concepts #                                                                                              
+Author: Delphine De Tavernier                                                                   
+License: MIT, see [LICENSE](LICENSE). Copyright (c) 2017-2026 Delphine De Tavernier.         
+If you use this toolbox or its figures in a publication or presentation, please cite it as:     
+D. De Tavernier, Wind turbine drawings: a MATLAB toolbox for 3-D figures, and animations of     
+wind energy concepts, 2026. <link or DOI>                                                       
 
----------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------
 
 ## Abstract
 
